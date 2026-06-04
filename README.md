@@ -8,5 +8,5 @@ my most awaited day of the year:) All around greenery is starting slowly....
 - [ ] Buy Sunscreen :)
 
 
-![Spring image](https://github.com/user-attachments/files/28590701/spring4.jpg.copy.tiff)
+![Spring image](https://github.com/Koodali-Sushma/my-first-repository/blob/main/spring4.jpg%20copy.tiff)
 
